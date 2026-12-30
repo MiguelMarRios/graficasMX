@@ -50,19 +50,30 @@ the editor. The bar chart race uses `gganimate`.
 
 ## Licences
 
-The package is MIT. The editor includes d3 (ISC), gifenc, mp4-muxer and
-webm-muxer (MIT), and fonts under the SIL Open Font License.
+The package is AGPL-3. The editor includes d3 (ISC), gifenc, mp4-muxer
+and webm-muxer (MIT), and fonts under the SIL Open Font License.
 
 ## Credit
 
 Created by Miguel Ángel Martínez Ríos ([ORCID
-0000-0002-6101-4663](https://orcid.org/0000-0002-6101-4663)). It is free
-to use, adapt and share, also in paid work, under the MIT licence, which
-requires keeping the author’s copyright notice in any copy. If you use
-it in an article, report, map, class or news story, please credit it:
+0000-0002-6101-4663](https://orcid.org/0000-0002-6101-4663)).
+
+- **Free to use, adapt and share**, also in paid work, under the
+  [AGPL-3](https://miguelmarrios.github.io/graficasMX/LICENSE.md): keep
+  the author’s credit, and if you distribute a tool built on this code,
+  or offer it online, publish its source code under the same licence.
+- **Closed products:** if you do not want to publish your code, write to
+  <p42538@correo.uia.mx> for a commercial licence.
+- **Names and logos** are not covered by the licence: do not use them
+  for your own product or to suggest endorsement.
+- **Data** belong to the institutions that produced them. Credit them
+  too.
+
+If you use it in an article, report, map, class or news story, cite it
+as:
 
 > Martínez Ríos, M. Á. (2026). *graficasMX: Arma gráficas con el ratón y
-> quédate con el código de ggplot2* (version 0.2.2).
+> quédate con el código de ggplot2* (version 0.2.3).
 > <https://github.com/MiguelMarRios/graficasMX>
 
 Cite the institution that produced the data too.
