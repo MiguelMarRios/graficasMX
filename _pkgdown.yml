@@ -1,0 +1,16 @@
+url: https://miguelmarrios.github.io/graficasMX/
+lang: es
+template:
+  bootstrap: 5
+  bslib:
+    bg: "#FFFFFF"
+    fg: "#2F3A33"
+    primary: "#24506B"
+    navbar-bg: "#24506B"
+    base_font: {google: "Source Sans 3"}
+    heading_font: {google: "Source Serif 4"}
+reference:
+- title: Armar la gráfica
+  contents: [graficar, ultimo_codigo, cerrar_graficas]
+- title: Sin R
+  contents: [copiar_creador]

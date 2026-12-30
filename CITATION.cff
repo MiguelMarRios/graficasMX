@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Si usas este paquete, cítalo así. If you use this package, please cite it."
+type: software
+title: "graficasMX: Arma gráficas con el ratón y quédate con el código de ggplot2"
+version: 0.2.2
+date-released: 2026-12-29
+authors:
+  - family-names: "Martínez Ríos"
+    given-names: "Miguel Ángel"
+    orcid: "https://orcid.org/0000-0002-6101-4663"
+repository-code: "https://github.com/MiguelMarRios/graficasMX"
+license: MIT
